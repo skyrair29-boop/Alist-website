@@ -42,3 +42,7 @@ footer{background:#170e13;color:#e8c1cd;padding:24px 18px;text-align:center;font
 .contact a:not(.button){text-decoration:none;color:var(--wine);font-weight:700}
 .contact a:not(.button):hover{text-decoration:underline}
 @media(max-width:700px){.wrap{width:min(100% - 32px,1120px)}.nav{align-items:flex-start;flex-direction:column;padding:15px 0;gap:10px}nav{gap:10px 15px}nav a{font-size:9px}.hero{padding:70px 0 65px}.hero:after{right:3%;top:8%;font-size:110px}section{padding:54px 0}.tile{padding:22px 20px;min-height:0}}
+
+.home-hero{padding-top:38px}
+.hero-banner{display:block;width:100%;max-height:330px;object-fit:contain;object-position:left center;margin:0 0 42px;filter:drop-shadow(0 16px 30px rgba(67,24,43,.08))}
+@media(max-width:700px){.home-hero{padding-top:22px}.hero-banner{max-height:190px;margin-bottom:30px}}

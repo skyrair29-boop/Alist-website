@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Anyone can be A*L!$T. Show your sound.</title>
+  <desc id="description">A bold pink and burgundy creative-house banner with a star, atmospheric clouds, and textured paper.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#f8cbd7"/>
+      <stop offset=".52" stop-color="#ec9caf"/>
+      <stop offset="1" stop-color="#6f1836"/>
+    </linearGradient>
+    <linearGradient id="clouds" x2="0" y2="1">
+      <stop stop-color="#6f1836" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#32101f" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="1">
+      <stop stop-color="#781b3a"/>
+      <stop offset="1" stop-color="#a5264b"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .2"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <path id="star" d="M0-54 13-13 54 0 13 13 0 54-13 13-54 0-13-13Z"/>
+  </defs>
+  <rect width="1200" height="675" fill="url(#paper)"/>
+  <circle cx="1020" cy="210" r="220" fill="#fff0f3" opacity=".22" filter="url(#soft)"/>
+  <path d="M0 568c94-60 131-22 202-80 68-56 120-3 171 31 53-75 116-72 158-15 44-81 120-79 161-18 64-91 141-87 184-19 42-49 90-52 139-22 58-43 120-3 185 19v211H0Z" fill="url(#clouds)"/>
+  <path d="M0 622c82-47 140-27 201-85 58-55 107-38 153 26 54-73 104-60 151 8 45-77 108-94 164-12 44-58 116-64 161-1 48-69 111-73 169-20 62-55 120-31 201 8v129H0Z" fill="#35101f" opacity=".7"/>
+  <rect width="1200" height="675" fill="#fff" opacity=".26" filter="url(#grain)"/>
+  <g fill="#28131c">
+    <text x="48" y="75" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="900" letter-spacing="3">A*L!$T</text>
+    <text x="795" y="70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="3">INDEPENDENT CREATIVE HOUSE</text>
+    <text x="64" y="215" font-family="Impact, 'Arial Black', sans-serif" font-size="115" font-style="italic" font-weight="900" letter-spacing="-3">ANYONE CAN</text>
+    <text x="64" y="420" fill="#fbe8ed" font-family="Impact, 'Arial Black', sans-serif" font-size="90" font-style="italic" font-weight="900" letter-spacing="-3" textLength="1060" lengthAdjust="spacingAndGlyphs">SHOW YOUR SOUND.</text>
+  </g>
+  <path d="M54 225h687v125H54z" fill="url(#accent)"/>
+  <text x="72" y="330" fill="#fff3f6" font-family="Impact, 'Arial Black', sans-serif" font-size="112" font-style="italic" font-weight="900" letter-spacing="-3">BE A*L!$T.</text>
+  <ellipse cx="1003" cy="265" rx="185" ry="70" fill="none" stroke="#8e2342" stroke-width="5" opacity=".7" transform="rotate(-17 1003 265)"/>
+  <use href="#star" transform="translate(1010 251) scale(1.05)" fill="url(#accent)"/>
+  <use href="#star" transform="translate(1144 70) scale(.34)" fill="#6f1836"/>
+  <g fill="#56172d" opacity=".34">
+    <circle cx="93" cy="116" r="3"/><circle cx="278" cy="97" r="2"/><circle cx="421" cy="151" r="3"/>
+    <circle cx="635" cy="102" r="2"/><circle cx="880" cy="149" r="3"/><circle cx="1140" cy="400" r="2"/>
+    <circle cx="102" cy="503" r="2"/><circle cx="1148" cy="550" r="3"/><circle cx="320" cy="540" r="2"/>
+  </g>
+</svg>

@@ -1,1 +1,76 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact | A*L!$T</title><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap nav"><a class="brand" href="index.html">A*L!$T</a><nav><a href="index.html">HOME</a><a href="what-we-do.html">WHAT WE DO</a><a href="services.html">SERVICES</a></nav></div></header><main><section class="hero contact"><div class="wrap"><div class="kicker">Let's work</div><h1>WHAT ARE YOU<br><em>TRYING TO BUILD?</em></h1><p class="lead">Send a short description of the project, what kind of help you need, and the budget you're working with. We'll start with a clear conversation about the right next step.</p><a class="button" href="mailto:skyrair29@gmail.com?subject=Project%20Inquiry%20%7C%20A*L!%24T">EMAIL A*L!$T ↗</a><p><a href="tel:+17193041721">719-304-1721</a><br><a href="mailto:skyrair29@gmail.com">skyrair29@gmail.com</a></p></div></section></main><footer>A*L!$T · SHOW YOUR SOUND.</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tell A*L!$T about your project and the support you need.">
+  <title>Contact | A*L!$T</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">A*L!$T</a>
+    <nav>
+      <a href="what-we-do.html">WHAT WE DO</a>
+      <a href="services.html">SERVICES</a>
+      <a href="talent.html">TALENT</a>
+      <a href="websites.html">WEBSITES</a>
+      <a href="contact.html#contact-form">CONTACT</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="kicker">Let's work</div>
+      <h1>WHAT ARE YOU<br><em>TRYING TO BUILD?</em></h1>
+      <p class="lead">Tell us what you’re working on, what kind of help you need, and any budget or timing details you already have.</p>
+    </div>
+  </section>
+  <section class="pink">
+    <div class="wrap contact-layout">
+      <div>
+        <div class="kicker">Start a conversation</div>
+        <h2>WHAT'S THE<br>FIRST MOVE?</h2>
+        <p>Share a few details and we’ll help identify a clear next step. There’s no commitment in reaching out.</p>
+        <p><a href="tel:+17193041721">719-304-1721</a><br><a href="mailto:skyrair29@gmail.com">skyrair29@gmail.com</a></p>
+      </div>
+      <form class="project-form" id="contact-form" action="mailto:skyrair29@gmail.com" method="post" enctype="text/plain">
+        <label for="name">Your name
+          <input id="name" name="name" autocomplete="name" required>
+        </label>
+        <label for="email">Your email
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </label>
+        <label for="project">What are you building?
+          <textarea id="project" name="project" required></textarea>
+        </label>
+        <label for="budget">Budget or timing (optional)
+          <input id="budget" name="budget">
+        </label>
+        <button class="button" type="submit">OPEN EMAIL TO SEND ↗</button>
+        <p class="form-help">This opens your email app with your message ready to send. If it doesn’t open, email us directly at <a href="mailto:skyrair29@gmail.com">skyrair29@gmail.com</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>A*L!$T · SHOW YOUR SOUND.</footer>
+<script>
+  document.querySelector('#contact-form').addEventListener('submit', event => {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    const message = [
+      `Name: ${form.get('name')}`,
+      `Email: ${form.get('email')}`,
+      `Budget or timing: ${form.get('budget') || 'Not specified'}`,
+      '',
+      'Project:',
+      form.get('project')
+    ].join('\n');
+    const subject = `Project inquiry | ${form.get('name')}`;
+    window.location.href = `mailto:skyrair29@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+  });
+</script>
+</body>
+</html>

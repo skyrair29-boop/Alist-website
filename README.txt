@@ -6,7 +6,8 @@ Files:
 - services.html: services list
 - talent.html: talent and model support
 - websites.html: website and domain services
-- contact.html: contact page
+- contact.html: contact form (opens a prefilled email)
+- hero-banner.svg: local homepage hero artwork
 - style.css: shared visual styling
 
 Edit any .html or .css file directly in GitHub's browser editor. The site is plain HTML/CSS, with no paid builder, database, or plugin requirement. Deploy it with Cloudflare Pages using the GitHub repository. Keep the existing WordPress site live until the new version is checked.
